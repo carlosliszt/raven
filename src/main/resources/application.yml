@@ -1,0 +1,21 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+  shutdown: graceful
+
+spring:
+  application:
+    name: raven
+  datasource:
+    url: ${RAVEN_DB_URL:jdbc:postgresql://localhost:5432/raven}
+    username: ${RAVEN_DB_USER:raven}
+    password: ${RAVEN_DB_PASSWORD:raven}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, prometheus
+
+raven:
+  api-key: ${RAVEN_API_KEY:}
