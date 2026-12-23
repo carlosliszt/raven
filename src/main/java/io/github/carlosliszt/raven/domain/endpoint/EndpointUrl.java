@@ -1,9 +1,19 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.endpoint;
 
 import io.github.carlosliszt.raven.domain.InvalidRequestException;
 
 import java.net.URI;
 
+/**
+ * A valid HTTP address, with its host.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public record EndpointUrl(String text, String host) {
 
     public static EndpointUrl parse(String text) {

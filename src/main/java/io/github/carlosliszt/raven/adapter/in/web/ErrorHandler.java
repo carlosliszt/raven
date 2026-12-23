@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.in.web;
 
 import io.github.carlosliszt.raven.domain.InvalidRequestException;
@@ -9,6 +13,12 @@ import org.springframework.http.ProblemDetail;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
+/**
+ * Turns the exceptions of the domain into HTTP answers.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @RestControllerAdvice
 class ErrorHandler {
 

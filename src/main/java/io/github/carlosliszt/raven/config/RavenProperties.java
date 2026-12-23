@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
@@ -7,6 +11,9 @@ import org.springframework.util.unit.DataSize;
 import java.time.Duration;
 
 /**
+ * Settings under {@code raven}.
+ *
+ * @author Carlos Miguel
  * @param allowPrivateAddresses whether endpoints may point to internal addresses
  * @param workers               deliveries sent at the same time by this instance
  * @param maxPerEndpoint        deliveries sent at the same time to one endpoint, by all instances
@@ -16,6 +23,7 @@ import java.time.Duration;
  * @param pauseAfter            failures in a row that pause an endpoint
  * @param maxPause              longest wait between two probes of a paused endpoint
  * @param retention             how long finished messages are kept
+ * @since 1.0.0
  */
 @ConfigurationProperties("raven")
 public record RavenProperties(

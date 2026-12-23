@@ -1,8 +1,18 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.endpoint;
 
 import java.net.Inet4Address;
 import java.net.InetAddress;
 
+/**
+ * Tells addresses on the internet from internal and reserved ones.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class PublicAddress {
 
     private PublicAddress() {

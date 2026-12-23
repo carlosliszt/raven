@@ -1,8 +1,17 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven;
 
 import org.springframework.boot.SpringApplication;
 
-/** Runs raven with a temporary database and short waits, for the demo. Started by {@code ./gradlew bootTestRun}. */
+/**
+ * Runs raven with a temporary database and short waits, for the demo. Started by {@code ./gradlew bootTestRun}.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class LocalRaven {
 
     private LocalRaven() {

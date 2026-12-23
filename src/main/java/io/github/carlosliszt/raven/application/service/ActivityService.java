@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.application.port.in.RunMaintenance;
@@ -13,6 +17,12 @@ import io.github.carlosliszt.raven.domain.delivery.DeliveryStatus;
 import java.time.Duration;
 import java.util.List;
 
+/**
+ * Reads recent activity and does the periodic cleaning.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class ActivityService implements ViewActivity, RunMaintenance {
 
     private final ActivityRepository activity;

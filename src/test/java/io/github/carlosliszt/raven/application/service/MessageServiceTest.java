@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.application.port.in.PublishMessage.Command;
@@ -32,7 +36,12 @@ import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-/** Runs without Spring or a database. */
+/**
+ * Runs without Spring or a database.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 class MessageServiceTest {
 
     private final Map<String, Message> byKey = new HashMap<>();

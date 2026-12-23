@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.config;
 
 import io.github.carlosliszt.raven.application.port.out.ActivityRepository;
@@ -22,7 +26,12 @@ import org.springframework.context.annotation.Configuration;
 
 import java.time.Clock;
 
-/** Builds the application, which knows nothing about Spring. */
+/**
+ * Builds the application, which knows nothing about Spring.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Configuration(proxyBeanMethods = false)
 class UseCaseConfiguration {
 

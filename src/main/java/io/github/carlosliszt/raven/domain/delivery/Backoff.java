@@ -1,8 +1,18 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.delivery;
 
 import java.time.Duration;
 import java.util.concurrent.ThreadLocalRandom;
 
+/**
+ * Calculates how long to wait after a failure.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class Backoff {
 
     private Backoff() {

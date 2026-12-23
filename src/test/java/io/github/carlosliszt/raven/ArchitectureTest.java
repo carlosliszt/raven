@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven;
 
 import com.tngtech.archunit.core.importer.ImportOption.DoNotIncludeTests;
@@ -9,6 +13,12 @@ import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
 import static com.tngtech.archunit.library.dependencies.SlicesRuleDefinition.slices;
 
+/**
+ * Keeps the layers from using what they should not.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @AnalyzeClasses(packagesOf = RavenApplication.class, importOptions = DoNotIncludeTests.class)
 class ArchitectureTest {
 

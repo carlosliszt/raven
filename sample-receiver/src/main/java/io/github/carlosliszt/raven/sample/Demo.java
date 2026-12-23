@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.sample;
 
 import io.github.carlosliszt.raven.sample.RavenClient.Registered;
@@ -10,7 +14,12 @@ import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 
-/** Publishes orders to three receivers, takes one of them down for a while and checks that nothing was lost. */
+/**
+ * Publishes orders to three receivers, takes one of them down for a while and checks that nothing was lost.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class Demo {
 
     private static final int SECONDS = 24;

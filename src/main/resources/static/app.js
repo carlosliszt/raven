@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 const $ = (id) => document.getElementById(id);
 const rows = new Map();
 let key = sessionStorage.getItem("raven-key") ?? "";

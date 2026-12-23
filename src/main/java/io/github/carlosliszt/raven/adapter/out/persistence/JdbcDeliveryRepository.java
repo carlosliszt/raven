@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.persistence;
 
 import io.github.carlosliszt.raven.application.port.out.DeliveryRepository;
@@ -11,6 +15,12 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.List;
 
+/**
+ * Deliveries in PostgreSQL.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Repository
 class JdbcDeliveryRepository implements DeliveryRepository {
 

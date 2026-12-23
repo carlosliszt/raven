@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.endpoint;
 
 import io.github.carlosliszt.raven.domain.Ids;
@@ -7,8 +11,12 @@ import java.time.Instant;
 import java.util.List;
 
 /**
+ * An address that receives messages.
+ *
+ * @author Carlos Miguel
  * @param events   message types it receives; empty for all
  * @param failures failures in a row
+ * @since 1.0.0
  */
 public record Endpoint(String id, String url, String description, List<String> events, boolean enabled, int failures,
                        Instant createdAt) {

@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.persistence;
 
 import io.github.carlosliszt.raven.application.port.out.MessageRepository;
@@ -11,6 +15,12 @@ import java.sql.Timestamp;
 import java.time.Duration;
 import java.util.Optional;
 
+/**
+ * Messages in PostgreSQL.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Repository
 class JdbcMessageRepository implements MessageRepository {
 

@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.in.web;
 
 import io.github.carlosliszt.raven.config.RavenProperties;
@@ -15,7 +19,12 @@ import java.net.UnknownHostException;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 
-/** Requires the API key on everything except the dashboard's files and the health check. */
+/**
+ * Requires the API key on everything except the dashboard's files and the health check.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class ApiKeyFilter extends OncePerRequestFilter {
 

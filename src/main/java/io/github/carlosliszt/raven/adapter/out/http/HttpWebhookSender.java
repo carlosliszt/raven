@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.http;
 
 import io.github.carlosliszt.raven.application.port.out.HostChecker;
@@ -24,6 +28,12 @@ import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
+/**
+ * Sends signed requests. Does not follow redirects, which could lead to an internal address.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class HttpWebhookSender implements WebhookSender {
 

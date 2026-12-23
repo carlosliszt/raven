@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.persistence;
 
 import io.github.carlosliszt.raven.application.port.out.EndpointRepository;
@@ -13,6 +17,12 @@ import java.sql.Timestamp;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Endpoints in PostgreSQL.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Repository
 class JdbcEndpointRepository implements EndpointRepository {
 

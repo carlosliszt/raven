@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.persistence;
 
 import io.github.carlosliszt.raven.application.port.out.DeliveryQueue;
@@ -11,6 +15,12 @@ import java.time.Duration;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Queue on the deliveries table. {@code skip locked} keeps workers from waiting for each other.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Repository
 class JdbcDeliveryQueue implements DeliveryQueue {
 

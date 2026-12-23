@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.in.web;
 
 import com.fasterxml.jackson.annotation.JsonRawValue;
@@ -23,6 +27,12 @@ import tools.jackson.databind.json.JsonMapper;
 import java.time.Instant;
 import java.util.List;
 
+/**
+ * REST API for messages.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @RestController
 @RequestMapping("/api/messages")
 class MessageController {

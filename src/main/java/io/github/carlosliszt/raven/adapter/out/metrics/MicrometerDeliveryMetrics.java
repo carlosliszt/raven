@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.metrics;
 
 import io.github.carlosliszt.raven.application.port.out.DeliveryMetrics;
@@ -9,6 +13,12 @@ import org.springframework.stereotype.Component;
 import java.time.Duration;
 import java.util.concurrent.atomic.AtomicLong;
 
+/**
+ * Publishes the metrics through Micrometer.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class MicrometerDeliveryMetrics implements DeliveryMetrics {
 

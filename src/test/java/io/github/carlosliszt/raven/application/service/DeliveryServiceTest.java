@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.TestDatabase;
@@ -38,6 +42,12 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+/**
+ * Queue, leases, limits and pauses, on a real PostgreSQL.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @SpringBootTest(webEnvironment = WebEnvironment.NONE, properties = {
         "raven.max-per-endpoint=3", "raven.pause-after=3", "raven.max-attempts=4"})
 @DirtiesContext

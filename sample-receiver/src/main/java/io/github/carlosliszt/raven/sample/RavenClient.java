@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.sample;
 
 import java.io.IOException;
@@ -12,6 +16,12 @@ import java.util.regex.MatchResult;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/**
+ * The calls to the raven API that the demo needs.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 final class RavenClient {
 
     private static final Pattern PENDING = Pattern.compile("\"pending\":(\\d+)");

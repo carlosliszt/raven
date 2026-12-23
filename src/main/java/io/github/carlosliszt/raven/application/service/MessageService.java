@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.application.port.in.FindMessage;
@@ -16,6 +20,12 @@ import java.nio.charset.StandardCharsets;
 import java.time.Clock;
 import java.time.Instant;
 
+/**
+ * Stores each message once and creates its deliveries.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class MessageService implements PublishMessage, FindMessage {
 
     private final MessageRepository messages;

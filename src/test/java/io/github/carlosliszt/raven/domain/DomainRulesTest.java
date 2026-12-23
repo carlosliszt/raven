@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain;
 
 import io.github.carlosliszt.raven.domain.delivery.Backoff;
@@ -20,6 +24,12 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+/**
+ * Signatures, waits, pauses and internal addresses.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 class DomainRulesTest {
 
     /** Example published by Standard Webhooks. */

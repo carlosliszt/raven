@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.in.worker;
 
 import io.github.carlosliszt.raven.application.port.in.DeliverMessages;
@@ -15,7 +19,12 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Semaphore;
 import java.util.concurrent.TimeUnit;
 
-/** Claims deliveries while there are free workers. On shutdown, waits for the ones being sent. */
+/**
+ * Claims deliveries while there are free workers. On shutdown, waits for the ones being sent.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class Dispatcher implements WorkSignal, SmartLifecycle {
 

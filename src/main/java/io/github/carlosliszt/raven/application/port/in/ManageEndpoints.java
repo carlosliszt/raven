@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.port.in;
 
 import io.github.carlosliszt.raven.domain.delivery.Delivery;
@@ -5,6 +9,12 @@ import io.github.carlosliszt.raven.domain.endpoint.EndpointStatus;
 
 import java.util.List;
 
+/**
+ * Registers endpoints and controls their deliveries.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public interface ManageEndpoints {
 
     /**

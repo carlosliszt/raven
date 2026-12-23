@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.message;
 
 import java.nio.charset.StandardCharsets;
@@ -5,6 +9,12 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
 
+/**
+ * Hash of a message's content.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 final class Fingerprint {
 
     private Fingerprint() {

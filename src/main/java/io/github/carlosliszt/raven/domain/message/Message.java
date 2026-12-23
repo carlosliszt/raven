@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.message;
 
 import io.github.carlosliszt.raven.domain.Ids;
@@ -6,9 +10,13 @@ import io.github.carlosliszt.raven.domain.InvalidRequestException;
 import java.time.Instant;
 
 /**
+ * Something that happened in the application, to be sent to the endpoints.
+ *
+ * @author Carlos Miguel
  * @param body           JSON sent to the endpoints
  * @param idempotencyKey may be {@code null}
  * @param fingerprint    tells whether two requests with the same key are the same
+ * @since 1.0.0
  */
 public record Message(String id, String type, String body, String idempotencyKey, String fingerprint,
                       Instant createdAt) {

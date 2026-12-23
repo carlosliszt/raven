@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven;
 
 import io.zonky.test.db.postgres.embedded.EmbeddedPostgres;
@@ -8,7 +12,12 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/** A real PostgreSQL shared by the tests, with a new database for each one that asks. */
+/**
+ * A real PostgreSQL shared by the tests, with a new database for each one that asks.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class TestDatabase {
 
     private static final AtomicInteger COUNT = new AtomicInteger();

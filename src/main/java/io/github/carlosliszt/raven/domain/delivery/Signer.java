@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.delivery;
 
 import javax.crypto.Mac;
@@ -7,7 +11,12 @@ import java.security.GeneralSecurityException;
 import java.security.SecureRandom;
 import java.util.Base64;
 
-/** Signs requests as described by <a href="https://www.standardwebhooks.com">Standard Webhooks</a>. */
+/**
+ * Signs requests as described by <a href="https://www.standardwebhooks.com">Standard Webhooks</a>.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class Signer {
 
     private static final String PREFIX = "whsec_";

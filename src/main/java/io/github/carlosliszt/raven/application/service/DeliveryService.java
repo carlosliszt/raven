@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.application.port.in.DeliverMessages;
@@ -16,6 +20,12 @@ import java.time.Duration;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Decides what is sent next and what happens after each attempt.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class DeliveryService implements DeliverMessages {
 
     private final DeliveryQueue queue;

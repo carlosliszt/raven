@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.persistence;
 
 import io.github.carlosliszt.raven.application.port.out.ActivityRepository;
@@ -8,6 +12,12 @@ import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
+/**
+ * Reads recent activity from the attempts table.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Repository
 class JdbcActivityRepository implements ActivityRepository {
 

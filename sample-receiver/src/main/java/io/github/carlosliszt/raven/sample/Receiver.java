@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.sample;
 
 import com.sun.net.httpserver.HttpExchange;
@@ -18,7 +22,12 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/** Receives webhooks: checks the signature and ignores messages it already has. */
+/**
+ * Receives webhooks: checks the signature and ignores messages it already has.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class Receiver implements AutoCloseable {
 
     private static final long TOLERANCE_SECONDS = 300;

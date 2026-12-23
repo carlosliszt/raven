@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.application.service;
 
 import io.github.carlosliszt.raven.application.port.in.ManageEndpoints;
@@ -19,6 +23,12 @@ import java.net.UnknownHostException;
 import java.time.Clock;
 import java.util.List;
 
+/**
+ * Checks and stores endpoints, and resumes deliveries when asked.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public final class EndpointService implements ManageEndpoints {
 
     private static final int MAX_LISTED = 100;

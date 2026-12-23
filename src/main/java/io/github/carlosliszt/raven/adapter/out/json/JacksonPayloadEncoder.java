@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.out.json;
 
 import com.fasterxml.jackson.annotation.JsonRawValue;
@@ -7,6 +11,12 @@ import tools.jackson.databind.json.JsonMapper;
 
 import java.time.Instant;
 
+/**
+ * Encodes payloads with Jackson, without parsing the data again.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class JacksonPayloadEncoder implements PayloadEncoder {
 

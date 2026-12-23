@@ -1,7 +1,17 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.domain.delivery;
 
 import java.time.Duration;
 
+/**
+ * How many times a delivery is tried and how long it waits in between.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 public record RetryPolicy(int maxAttempts, Duration baseDelay, Duration maxDelay) {
 
     /** The wait asked by the endpoint counts when it is longer, up to the maximum. */

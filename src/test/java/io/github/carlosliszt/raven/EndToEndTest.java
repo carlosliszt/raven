@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven;
 
 import com.sun.net.httpserver.HttpServer;
@@ -35,6 +39,12 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+/**
+ * Runs the whole application: outages, crashes, two instances and invalid requests.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 class EndToEndTest {
 
     private static final Duration LIMIT = Duration.ofSeconds(40);

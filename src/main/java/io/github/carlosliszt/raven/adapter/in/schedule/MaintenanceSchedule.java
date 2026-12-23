@@ -1,3 +1,7 @@
+/*
+ * Copyright (c) 2026 Carlos Miguel
+ * SPDX-License-Identifier: MIT
+ */
 package io.github.carlosliszt.raven.adapter.in.schedule;
 
 import io.github.carlosliszt.raven.application.port.in.RunMaintenance;
@@ -6,6 +10,12 @@ import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
+/**
+ * Runs the periodic tasks.
+ *
+ * @author Carlos Miguel
+ * @since 1.0.0
+ */
 @Component
 class MaintenanceSchedule {
 
