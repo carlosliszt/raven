@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: raven
+      POSTGRES_PASSWORD: raven
+    volumes:
+      - data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "raven"]
+      interval: 2s
+      retries: 30
+
+  raven:
+    build:
+      context: .
+      target: raven
+    environment:
+      RAVEN_API_KEY: ${RAVEN_API_KEY:?Set RAVEN_API_KEY}
+      RAVEN_DB_URL: jdbc:postgresql://postgres:5432/raven
+      RAVEN_ALLOWPRIVATEADDRESSES: ${RAVEN_ALLOW_PRIVATE_ADDRESSES:-false}
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/actuator/health"]
+      interval: 2s
+      retries: 30
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    secrets: [raven_api_key]
+    ports:
+      - "127.0.0.1:9090:9090"
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/provisioning/dashboards/raven.json
+    volumes:
+      - ./monitoring/grafana:/etc/grafana/provisioning:ro
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  demo:
+    build:
+      context: .
+      target: demo
+    environment:
+      RAVEN_API_KEY: ${RAVEN_API_KEY:?Set RAVEN_API_KEY}
+    command: ["http://raven:8080", "demo"]
+    profiles: [demo]
+
+volumes:
+  data:
+
+secrets:
+  raven_api_key:
+    environment: RAVEN_API_KEY

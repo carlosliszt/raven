@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: raven
+    metrics_path: /actuator/prometheus
+    authorization:
+      credentials_file: /run/secrets/raven_api_key
+    static_configs:
+      - targets: [raven:8080]
