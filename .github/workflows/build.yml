@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
@@ -28,7 +28,7 @@ jobs:
       RAVEN_API_KEY: ci
       RAVEN_ALLOW_PRIVATE_ADDRESSES: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: docker compose up -d --build --wait --wait-timeout 180
       - name: Run the demo
         run: docker compose run --rm --use-aliases demo
