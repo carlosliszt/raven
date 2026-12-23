@@ -26,6 +26,7 @@ dependencies {
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testImplementation project(':sample-receiver')
+    testImplementation 'com.tngtech.archunit:archunit-junit5:1.4.1'
     testImplementation platform('io.zonky.test.postgres:embedded-postgres-binaries-bom:18.7.0')
     testImplementation 'io.zonky.test:embedded-postgres:2.2.3'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
