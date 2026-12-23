@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>raven</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⛧ raven</h1>
+    <p id="summary" role="status">Connecting…</p>
+  </header>
+  <form id="login" hidden>
+    <label for="key">API key</label>
+    <input id="key" type="password" autocomplete="off" required>
+    <button>Connect</button>
+  </form>
+  <main>
+    <div>
+      <section class="chart" aria-labelledby="chart-title">
+        <div class="chart-head">
+          <h2 id="chart-title">Attempts per second</h2>
+          <p class="legend"><span class="key ok"></span>Delivered <span class="key bad"></span>Failed</p>
+        </div>
+        <div class="plot">
+          <span id="peak" class="tick"></span>
+          <div id="bars"></div>
+          <div id="tip" hidden></div>
+        </div>
+        <p class="axis"><span>60 seconds ago</span><span>now</span></p>
+        <details>
+          <summary>Show as a table</summary>
+          <div class="table"><table>
+            <thead><tr><th>Time</th><th>Delivered</th><th>Failed</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table></div>
+        </details>
+      </section>
+      <section aria-labelledby="endpoints-title">
+        <h2 id="endpoints-title">Endpoints</h2>
+        <div id="endpoints"></div>
+      </section>
+    </div>
+    <section aria-labelledby="attempts-title">
+      <h2 id="attempts-title">Latest attempts</h2>
+      <ol id="attempts"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
