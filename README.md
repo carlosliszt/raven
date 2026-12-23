@@ -103,6 +103,38 @@ stateDiagram-v2
 - **With the default settings** a delivery is tried 16 times in about 5 hours, or longer while its endpoint is paused.
 - `Retry-After` is respected, and `410 Gone` disables the endpoint.
 
+## Architecture
+
+raven follows the hexagonal architecture: the rules don't know about HTTP, SQL or Spring, only about interfaces.
+
+```mermaid
+flowchart LR
+    web[web] --> in
+    worker[worker] --> in
+    schedule[schedule] --> in
+    subgraph core [Core]
+        in([port.in]) --> service --> domain
+        service --> out([port.out])
+    end
+    out --> persistence[persistence]
+    out --> http[http]
+    out --> json[json]
+    out --> metrics[metrics]
+```
+
+| Package | |
+|---|---|
+| `domain` | Endpoints, messages, deliveries, and the rules for retries, pauses and signatures. Plain Java |
+| `application.port.in` | What raven does: publish, manage endpoints, deliver |
+| `application.port.out` | What it needs: storage, a queue, an HTTP sender, metrics |
+| `application.service` | The use cases, written against the ports |
+| `adapter.in` | REST API, delivery workers and scheduled tasks |
+| `adapter.out` | PostgreSQL, HTTP client, JSON and Micrometer |
+| `config` | Settings, and the only place that connects everything |
+
+[`ArchitectureTest`](src/test/java/io/github/carlosliszt/raven/ArchitectureTest.java) fails the build if a package
+uses something it shouldn't.
+
 ## API
 
 Send the key as `Authorization: Bearer <key>` when one is set.
